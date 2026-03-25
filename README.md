@@ -1,27 +1,29 @@
 # vr-shader
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-VR-shader for Quest/VisionPro with three.js.
+VR-shader for Quest/VisionPro with three.js
 
-## Demo
-The demo is available online: [VR-shader Demo](https://code4fukui.github.io/vr-shader/)
+**Live demo**: https://code4fukui.github.io/vr-shader/
 
 ## Features
-- Procedural shader animation for VR headsets
-- Support for both Oculus Quest and Vision Pro devices
-- Uses Three.js library for rendering
 
-## Requirements
-- WebGL-enabled browser
-- Oculus Quest or Vision Pro headset for VR experience
+- 3d visualization
 
-## Usage
-1. Clone the repository:
-   ```
-   git clone https://github.com/code4fukui/vr-shader.git
-   ```
-2. Open the `index.html` file in a web browser.
-3. Click the "Enter VR" button to start the VR experience.
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`isVisionPro.js`](https://code4fukui.github.io/fisheyes-viewer/isVisionPro.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-shader/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
